@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# datasets / compressed
+**/*.tar.gz
+**/cifar_100/
+**/train/
+**/test/
+
+# OS
+.DS_Store
+Thumbs.db
